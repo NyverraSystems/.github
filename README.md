@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../../Nyverra.png" alt="Nyverra Systems Logo" width="190" />
+<img src="../profile/Nyverra.png" alt="Nyverra Systems Logo" width="190" />
 
 <br/><br/>
 
