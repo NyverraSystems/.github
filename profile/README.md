@@ -136,19 +136,21 @@ Our objective is to engineer platforms that remain **maintainable, extensible, o
 
 Nyverra Systems is developing a growing ecosystem of software, security, intelligence, scientific, and operational platforms.
 
-| Platform             | Domain                  | Function                                                                                                                       |
-| -------------------- | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| **Nyverra Nexus**    | Business Operations     | Next-generation business operations, administration, client management, security, analytics, and organizational infrastructure |
-| **Veyra AI**         | Artificial Intelligence | Persistent AI systems, intelligent automation, operational assistance, and advanced human-machine interaction                  |
-| **WRAITHFRAME**      | Cybersecurity           | Enterprise offensive security, security research, adversary simulation, and threat intelligence platform                       |
-| **AetherGlass**      | Scientific Intelligence | Large-scale scientific, environmental, planetary, and security observability                                                   |
-| **Nyverra Syntra**   | Security Operations     | Enterprise SIEM, SOAR, security analytics, telemetry correlation, and threat detection                                         |
-| **EAGLESEER**        | Intelligence            | HUMINT, COMINT, OSINT, intelligence collection, analysis, and operational intelligence environment                             |
-| **Nyverra Vitaline** | Healthcare Technology   | Secure electronic medical record and healthcare information platform                                                           |
-| **Nyverra Signa**    | Document Systems        | Secure document creation, editing, management, and collaboration                                                               |
-| **Nyverra Vigil**    | Email Security          | AI-aware email security, phishing detection, malicious-content analysis, and user protection                                   |
-| **Nyverra Motions**  | Software Platform       | Nyverra software initiative focused on interactive and application-driven experiences                                          |
-| **Nyverra Atlas** | Robotics                | Robotic systems, intelligent embodiment, control interfaces, and autonomous platform research                                  |
+| Platform | Domain | Function |
+|----------|--------|----------|
+| **Nyverra Nexus Defense** | Defense & National Security | Mission-critical defense operations, security intelligence, situational awareness, and secure organizational infrastructure |
+| **Nyverra Nexus** | Business Operations | Next-generation business operations, administration, client management, security, analytics, and organizational infrastructure |
+| **Veyra AI** | Artificial Intelligence | Persistent AI systems, intelligent automation, operational assistance, and advanced human-machine interaction |
+| **WRAITHFRAME** | Cybersecurity | Enterprise offensive security, security research, adversary simulation, and threat intelligence platform |
+| **AetherGlass** | Scientific Intelligence | Large-scale scientific, environmental, planetary, and security observability |
+| **Nyverra Syntra** | Security Operations | Enterprise SIEM, SOAR, security analytics, telemetry correlation, and threat detection |
+| **EAGLESEER** | Intelligence | HUMINT, COMINT, OSINT, intelligence collection, analysis, and operational intelligence environment |
+| **Nyverra Vitaline** | Healthcare Technology | Secure electronic medical record and healthcare information platform |
+| **Nyverra Signa** | Document Systems | Enterprise document creation, editing, digital signatures, management, and secure collaboration |
+| **Nyverra Vigil** | Email Security | AI-aware email security, phishing detection, malicious-content analysis, and user protection |
+| **Nyverra Motions** | Interactive Software | Interactive digital motion, cursor visualization, and dynamic user experience customization |
+| **Nyverra Verravex** | Business Intelligence | Intelligent business prospecting, opportunity discovery, lead qualification, and outreach automation |
+| **Nyverra Atlas** | Robotics | Robotic systems, intelligent embodiment, control interfaces, and autonomous platform research |
 
 > Product availability, release stage, and public accessibility vary across the Nyverra ecosystem.
 
